@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌽 Agri Cerdas - AI Pendeteksi Penyakit Daun Jagung
 
-## Getting Started
+Agri Cerdas adalah aplikasi web berbasis _Machine Learning_ yang dirancang untuk membantu petani mendiagnosis penyakit pada daun jagung secara _real-time_ dan luring (_offline_) langsung dari _browser_.
 
-First, run the development server:
+## ✨ Fitur Utama
+
+- **🧠 Pemrosesan Klien (Client-Side AI):** Model berjalan sepenuhnya di dalam _browser_ menggunakan **TensorFlow.js**, sehingga tidak memerlukan _server/API backend_ untuk memproses gambar.
+- **⚡ Cepat & Ringan:** Menggunakan arsitektur **MobileNetV2** yang dioptimasi khusus untuk perangkat _mobile_.
+- **🛡️ Data Augmentation:** Model telah dilatih ulang dengan teknik rotasi, _zoom_, dan pergeseran gambar agar kebal terhadap berbagai variasi sudut foto.
+- **💡 Saran Penanganan:** Dilengkapi dengan fitur UX untuk memberikan instruksi pengobatan otomatis pasca-diagnosis.
+
+## 🦠 Kelas Penyakit yang Dideteksi
+
+1. **Bercak Daun** (_Gray Leaf Spot_)
+2. **Karat Daun** (_Common Rust_)
+3. **Hawar Daun** (_Northern Leaf Blight_)
+4. **Daun Sehat** (_Healthy_)
+
+## 🛠️ Teknologi yang Digunakan
+
+- **Frontend:** Next.js (React), Tailwind CSS
+- **Machine Learning:** TensorFlow (Python / Keras), TensorFlow.js (Web)
+- **Deployment:** Vercel
+
+## 🚀 Cara Menjalankan di Lokal (Development)
+
+1. _Clone repository_ ini ke komputer kamu.
+2. Buka terminal/CMD di dalam folder _project_ ini.
+3. Ketik dan jalankan perintah berikut secara berurutan:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
